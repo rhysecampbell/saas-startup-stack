@@ -1,6 +1,6 @@
 # saas-startup-stack
 
-[![CI - Tenki Cloud](https://github.com/NanaGyamfiPrempeh30/saas-startup-stack/actions/workflows/ci.yml/badge.svg)](https://github.com/NanaGyamfiPrempeh30/saas-startup-stack/actions/workflows/ci.yml)
+[![CI - Tenki Cloud](https://github.com/rhysecampbell/saas-startup-stack/actions/workflows/ci.yml/badge.svg)](https://github.com/rhysecampbell/saas-startup-stack/actions/workflows/ci.yml)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 
 A production-grade Kubernetes platform demonstrating EKS with Karpenter autoscaling, ArgoCD GitOps deployments, and CI/CD pipeline benchmarking between Tenki Cloud and GitHub Actions.
@@ -105,7 +105,7 @@ saas-startup-stack/
 ### 1. Clone the Repository
 
 ```bash
-git clone https://github.com/NanaGyamfiPrempeh30/eks-karpenter-gitops-bench.git
+git clone https://github.com/rhysecampbell/eks-karpenter-gitops-bench.git
 cd eks-karpenter-gitops-bench
 ```
 
@@ -255,14 +255,8 @@ aws ec2 delete-security-group --group-id <sg-id> --region eu-west-1
 terraform destroy
 ```
 
-## Blog & Documentation
-
-- [Medium Article: EKS + Karpenter + ArgoCD: From Zero to Production GitOps](https://medium.com/@yawgyamfiprempeh27/eks-karpenter-argocd-from-zero-to-production-gitops-with-25-cheaper-ci-cd-pipelines-heres-8bd81d4d657b)
-- [LinkedIn Post with Tenki Cloud Review](https://www.linkedin.com/posts/yaw-gyamfi-prempeh-4042a0129_marina-rivosecchi-asked-me-to-test-their-activity-7420386109093855232-PvR0?utm_source=share&utm_medium=member_desktop&rcm=ACoAAB-LVEQBg0VdUfIlrKCSIJY2L5CtsXns5lM)
-
 ## Acknowledgments
 
-- [Marina Rivosecchi](https://www.linkedin.com/in/marina-rivosecchi/) at Tenki Cloud for the CI/CD runner evaluation opportunity
 - AWS EKS and Karpenter teams for excellent documentation
 - ArgoCD community for GitOps best practices
 
@@ -272,7 +266,6 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 
 ## Author
 
-**Yaw Nana Gyamfi Prempeh**
-- GitHub: [@NanaGyamfiPrempeh30](https://github.com/NanaGyamfiPrempeh30)
-- LinkedIn: [Yaw Nana Gyamfi Prempeh](https://www.linkedin.com/in/yaw-gyamfi-prempeh-4042a0129/)
-- Medium: [@yawgyamfiprempeh27](https://medium.com/@yawgyamfiprempeh27)
+**Rhys Campbell**
+- GitHub: [@rhysecampbell](https://github.com/rhysecampbell)
+- LinkedIn: [Rhys Campbell](https://www.linkedin.com/in/rhysecampbell/)

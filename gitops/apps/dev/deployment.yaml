@@ -19,7 +19,7 @@ spec:
     spec:
       containers:
         - name: api
-          image: ghcr.io/nanagyamfiprempeh30/eks-karpenter-gitops-bench:latest
+          image: ghcr.io/rhysecampbell/eks-karpenter-gitops-bench:latest
           ports:
             - containerPort: 8080
           env:

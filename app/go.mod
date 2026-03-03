@@ -1,3 +1,3 @@
-module github.com/NanaGyamfiPrempeh30/eks-karpenter-gitops-bench
+module github.com/rhysecampbell/eks-karpenter-gitops-bench
 
 go 1.22

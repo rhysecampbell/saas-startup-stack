@@ -6,7 +6,7 @@ metadata:
 spec:
   project: default
   source:
-    repoURL: https://github.com/NanaGyamfiPrempeh30/eks-karpenter-gitops-bench.git
+    repoURL: https://github.com/rhysecampbell/eks-karpenter-gitops-bench.git
     targetRevision: main
     path: gitops/apps/dev
   destination:
