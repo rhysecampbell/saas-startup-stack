@@ -1,4 +1,4 @@
-# saas-startup-stack
+# SaaS Startup Stack
 
 [![CI - Tenki Cloud](https://github.com/rhysecampbell/saas-startup-stack/actions/workflows/ci.yml/badge.svg)](https://github.com/rhysecampbell/saas-startup-stack/actions/workflows/ci.yml)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
